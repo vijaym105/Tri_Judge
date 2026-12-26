@@ -2,5 +2,40 @@
 @plugin "@tailwindcss/typography";
 
 @theme {
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* Palette: 6F5849 / A78B71 / F6EBCE */
+  --color-bark: #6f5849;
+  --color-tan: #a78b71;
+  --color-cream: #f6ebce;
+
+  /* Tints/shades of the palette, for contrast */
+  --color-ink: #3b2f27; /* dark bark: text */
+  --color-paper: #fbf5e3; /* light cream: cards */
+  --color-sand: #eadcb8; /* darker cream: tracks, hover */
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+}
+
+/* Markdown styling that follows the palette */
+.prose-bark {
+  --tw-prose-body: var(--color-ink);
+  --tw-prose-headings: var(--color-ink);
+  --tw-prose-lead: var(--color-bark);
+  --tw-prose-links: var(--color-bark);
+  --tw-prose-bold: var(--color-ink);
+  --tw-prose-counters: var(--color-bark);
+  --tw-prose-bullets: var(--color-tan);
+  --tw-prose-hr: var(--color-sand);
+  --tw-prose-quotes: var(--color-ink);
+  --tw-prose-quote-borders: var(--color-tan);
+  --tw-prose-captions: var(--color-bark);
+  --tw-prose-code: var(--color-ink);
+  --tw-prose-pre-code: var(--color-cream);
+  --tw-prose-pre-bg: var(--color-ink);
+  --tw-prose-th-borders: var(--color-tan);
+  --tw-prose-td-borders: var(--color-sand);
 }
